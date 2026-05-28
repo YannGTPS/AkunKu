@@ -36,7 +36,7 @@ const footerLinks = {
     links: [
       { label: 'support@akunku.id', href: 'mailto:support@akunku.id' },
       { label: 'WhatsApp', href: '#' },
-      { label: 'Telegram', href: '#' },
+      { label: 'Telegram', href: 't.me/csakunku' },
     ],
   },
 };
